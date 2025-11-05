@@ -1,0 +1,5 @@
+{
+  "name": "AI Place Analyzer",
+  "description": "An AI-powered tool to identify unknown locations from images. Upload a photo, provide optional context, and get a precise address to discover and plan trips to places you've only seen in pictures.",
+  "requestFramePermissions": []
+}
